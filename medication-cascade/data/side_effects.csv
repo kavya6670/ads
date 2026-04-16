@@ -1,0 +1,43 @@
+drug,side_effect,severity,category
+Lisinopril,cough,moderate,ACE Inhibitor
+Lisinopril,dizziness,mild,ACE Inhibitor
+Lisinopril,high potassium,severe,ACE Inhibitor
+Amlodipine,swelling,mild,Calcium Channel Blocker
+Amlodipine,headache,mild,Calcium Channel Blocker
+Metformin,nausea,mild,Antidiabetic
+Metformin,stomach pain,moderate,Antidiabetic
+Metformin,diarrhea,mild,Antidiabetic
+Ibuprofen,stomach pain,moderate,NSAID
+Ibuprofen,nausea,mild,NSAID
+Ibuprofen,bleeding,severe,NSAID
+Atorvastatin,muscle pain,moderate,Statin
+Atorvastatin,liver damage,severe,Statin
+Atorvastatin,nausea,mild,Statin
+Furosemide,weakness,moderate,Diuretic
+Furosemide,dizziness,mild,Diuretic
+Furosemide,low potassium,severe,Diuretic
+Sertraline,insomnia,moderate,SSRI
+Sertraline,nausea,mild,SSRI
+Sertraline,drowsiness,mild,SSRI
+Amoxicillin,rash,moderate,Antibiotic
+Amoxicillin,diarrhea,mild,Antibiotic
+Warfarin,bleeding,severe,Anticoagulant
+Warfarin,bruising,moderate,Anticoagulant
+Metoprolol,hypotension,moderate,Beta Blocker
+Metoprolol,fatigue,mild,Beta Blocker
+Prednisone,high blood sugar,severe,Corticosteroid
+Prednisone,weight gain,moderate,Corticosteroid
+Prednisone,insomnia,mild,Corticosteroid
+Codeine,constipation,moderate,Opioid
+Codeine,drowsiness,moderate,Opioid
+Codeine,nausea,mild,Opioid
+Pantoprazole,headache,mild,PPI
+Omeprazole,nausea,mild,PPI
+Omeprazole,headache,mild,PPI
+Benzodiazepine,drowsiness,moderate,Anxiolytic
+Benzodiazepine,dependence,severe,Anxiolytic
+Digoxin,nausea,moderate,Cardiac Glycoside
+Digoxin,dizziness,moderate,Cardiac Glycoside
+Insulin,low blood sugar,severe,Antidiabetic
+Fluconazole,nausea,mild,Antifungal
+Fluconazole,headache,mild,Antifungal

@@ -1,0 +1,26 @@
+patient_id,drug,date,symptom,diagnosis
+P001,Lisinopril,2024-01-01,,Hypertension
+P001,Amlodipine,2024-01-10,cough,Cough
+P001,Omeprazole,2024-01-20,nausea,Acid Reflux
+P002,Metformin,2024-01-05,,Type 2 Diabetes
+P002,Ibuprofen,2024-01-15,stomach pain,Pain
+P002,Pantoprazole,2024-01-25,nausea,Gastritis
+P003,Atorvastatin,2024-02-01,,High Cholesterol
+P003,Metoclopramide,2024-02-10,muscle pain,Nausea
+P004,Furosemide,2024-02-05,,Heart Failure
+P004,Potassium Chloride,2024-02-15,weakness,Low Potassium
+P004,Digoxin,2024-02-20,nausea,Heart Rhythm
+P005,Sertraline,2024-03-01,,Depression
+P005,Benzodiazepine,2024-03-12,insomnia,Anxiety
+P005,Zolpidem,2024-03-20,drowsiness,Insomnia
+P006,Amoxicillin,2024-03-05,,Infection
+P006,Fluconazole,2024-03-15,rash,Fungal Infection
+P007,Warfarin,2024-03-10,,Anticoagulation
+P007,Aspirin,2024-03-20,bleeding,Pain
+P008,Metoprolol,2024-04-01,,Hypertension
+P008,Sildenafil,2024-04-10,hypotension,Erectile Dysfunction
+P009,Prednisone,2024-04-05,,Inflammation
+P009,Insulin,2024-04-15,high blood sugar,Diabetes
+P009,Glipizide,2024-04-22,high blood sugar,Diabetes
+P010,Codeine,2024-04-10,,Pain
+P010,Naloxone,2024-04-18,constipation,Opioid Overdose

@@ -1,0 +1,14 @@
+drug1,drug2,interaction_type,severity,description
+Warfarin,Aspirin,Pharmacodynamic,severe,Increased bleeding risk - both affect clotting
+Warfarin,Ibuprofen,Pharmacodynamic,severe,Significantly increased bleeding risk
+Metformin,Alcohol,Pharmacokinetic,severe,Risk of lactic acidosis
+Sertraline,Tramadol,Pharmacodynamic,severe,Risk of serotonin syndrome
+Metoprolol,Sildenafil,Pharmacodynamic,severe,Severe hypotension risk
+Digoxin,Furosemide,Pharmacodynamic,moderate,Low potassium increases digoxin toxicity
+Lisinopril,Potassium Chloride,Pharmacodynamic,moderate,Risk of hyperkalemia
+Codeine,Benzodiazepine,Pharmacodynamic,severe,CNS and respiratory depression
+Prednisone,Ibuprofen,Pharmacodynamic,moderate,Increased GI bleeding risk
+Atorvastatin,Amlodipine,Pharmacokinetic,moderate,Increased statin concentration
+Fluconazole,Warfarin,Pharmacokinetic,severe,Increased anticoagulant effect
+Amoxicillin,Warfarin,Pharmacodynamic,moderate,May alter anticoagulant effect
+Sertraline,Benzodiazepine,Pharmacodynamic,moderate,Increased CNS depression
